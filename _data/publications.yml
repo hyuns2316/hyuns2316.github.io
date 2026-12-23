@@ -1,5 +1,14 @@
 main:
 
+  - title: "Efficient Hand-Eye Calibration via Well-Conditioned Motion Guidance"
+    authors: "<strong>Hyunsoo Shin</strong>, Jaeho Lee, Ji-Hun Bae, Sungon Lee"
+    conference_short: "RA-L"
+    conference: "IEEE Robotics and Automation Letters, 2027."
+    pdf: https://doi.org/10.1109/LRA.2026.3764852
+    bibtex:
+    image: ./assets/img/teaser_example.png
+    notes:
+
   - title: "Sparse-Contact Hypothesis Generation for Tactile 6D Object Pose Estimation Via Correspondence Graph Optimization"
     authors: "Hyunho Hwang, <strong>Hyunsoo Shin</strong>, Jae-Han Park"
     conference_short: RA-L
