@@ -6,3 +6,4 @@ seen:
 - "A Correspondence Selection Method for Enhancing Robustness in 6-D Pose Estimation"
 - "An Efficient Initial Pose Estimation via Bayesian Search Space Reduction for Point Cloud-Based 6-D Object Pose Estimation"
 - "Sparse-Contact Hypothesis Generation for Tactile 6D Object Pose Estimation Via Correspondence Graph Optimization"
+- "Efficient Hand-Eye Calibration via Well-Conditioned Motion Guidance"
